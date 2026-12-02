@@ -225,3 +225,12 @@ Gin is the work of hundreds of contributors from around the world. We welcome an
 2. Join our community discussions and ask questions
 
 **All contributions are valued and help make Gin better for everyone!**
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [gin-gonic/gin](https://github.com/gin-gonic/gin), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/gin-gonic/gin
